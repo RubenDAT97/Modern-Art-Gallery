@@ -11,10 +11,7 @@
 .principal {
     margin-bottom: 100px;
     img {
-        padding: 0;
-        margin: 0;
-        width: 375px;
-        height: 240px;
+        width: 100%;
     }
     h1 {
         font-family: abs.$title-font;
@@ -67,8 +64,7 @@
         margin-bottom: 150px;
         img {
             margin-left: 400px;
-            height: 100%;
-            width: 540px;
+            width: 100%;
         }
         &__dates {
             display: flex;
@@ -397,6 +393,9 @@ footer {
     background-color: abs.$color-canela;
     padding: 20px;
     padding-top: 50px;
+    display: flex;
+    align-items: end;
+
     p {
        font-size: 18px;
         font-weight: 400;
@@ -410,11 +409,21 @@ footer {
         margin-bottom: 30px;
     }
     @include abs.breakpoint(tablet) {
-        padding: 20px 30px;
-        padding-bottom: 60px;
+        padding: 30px;
+        padding-bottom: 200px;
+
+        img {
+            width: 200px;
+        }
+        p {
+            font-size: 27px;
+        }
         .social {
             margin-top: 0;
             gap: 20px;
+            img {
+                width: 50px;
+            }
         }
 
     }
