@@ -263,26 +263,21 @@ footer {
     @include abs.breakpoint(tablet) {
         height: auto;
         display: flex;
-        justify-content: space-between;
+        justify-content: space-around;
         align-items: center;
         img {
-            width: 110px;
-            height: 40px;
-            margin: 25px;
+            width: 150px;
+            height: 100px;
         }
         p {
-            width: 281px;
+            width: 330px;
             height: 104px;
-            font-size: 16px;
+            font-size: 22px;
             font-weight: 400;
         }
         .social {
-            margin: 0;
-            margin-right: 5px;
-            margin-bottom: 40px;
             img {
-                width: 20px;
-                margin: 0;
+                width: 40px;
 
             }
         }
@@ -393,8 +388,10 @@ footer {
     background-color: abs.$color-canela;
     padding: 20px;
     padding-top: 50px;
-    display: flex;
-    align-items: end;
+    img {
+        width: 150px;
+        height: 40px;
+    }
 
     p {
        font-size: 18px;
@@ -407,16 +404,24 @@ footer {
         gap: 30px;
         margin-top: 40px;
         margin-bottom: 30px;
+        img {
+            width: 30px;
+        }
     }
     @include abs.breakpoint(tablet) {
         padding: 30px;
         padding-bottom: 200px;
+        display: flex;
+        align-items: center;
 
         img {
+            padding-top: 50px;
             width: 200px;
+            height: 150px;
         }
         p {
             font-size: 27px;
+            width: 400px;
         }
         .social {
             margin-top: 0;
